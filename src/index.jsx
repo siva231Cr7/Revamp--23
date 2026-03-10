@@ -1,0 +1,11 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
+import "./index.css";
+import Route from "./route/Route"; 
+ 
+import {RouterProvider} from "react-router-dom";
+
+
+const ReactRoot = ReactDOM.createRoot(document.getElementById ("root"));
+ReactRoot.render( <RouterProvider  router={Route} />  );
+ 
